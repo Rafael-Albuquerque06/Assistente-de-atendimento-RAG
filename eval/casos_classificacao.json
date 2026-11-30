@@ -1,0 +1,182 @@
+[
+  {
+    "mensagem": "Meu pedido 12 ainda não chegou e já passou do prazo.",
+    "intencao": "entrega",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Qual o status do pedido 8?",
+    "intencao": "status_pedido",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Quero cancelar a compra do pedido 4.",
+    "intencao": "cancelamento",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Como faço para trocar um fone que veio com defeito?",
+    "intencao": "troca_devolucao",
+    "urgencia": "media",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Posso pagar com dois cartões?",
+    "intencao": "pagamento",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "O boleto vence amanhã, ainda consigo pagar?",
+    "intencao": "pagamento",
+    "urgencia": "alta",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Amei o atendimento de vocês, obrigado!",
+    "intencao": "outro",
+    "urgencia": "baixa",
+    "sentimento": "positivo"
+  },
+  {
+    "mensagem": "O produto chegou antes do prazo, muito bom.",
+    "intencao": "entrega",
+    "urgencia": "baixa",
+    "sentimento": "positivo"
+  },
+  {
+    "mensagem": "Quero a segunda via da nota fiscal do pedido 15.",
+    "intencao": "duvida",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Vocês entregam no interior do Pará?",
+    "intencao": "entrega",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Meu cartão foi cobrado duas vezes no pedido 20!",
+    "intencao": "reclamacao",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Qual o prazo para devolver um produto?",
+    "intencao": "troca_devolucao",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "O rastreio não atualiza há três dias.",
+    "intencao": "entrega",
+    "urgencia": "media",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Quero falar com um atendente humano agora.",
+    "intencao": "outro",
+    "urgencia": "alta",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "O produto veio riscado, isso é um absurdo.",
+    "intencao": "reclamacao",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Consigo alterar o endereço de entrega do pedido 7?",
+    "intencao": "entrega",
+    "urgencia": "media",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Qual o desconto no Pix?",
+    "intencao": "pagamento",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Ainda não recebi o estorno do pedido cancelado.",
+    "intencao": "pagamento",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "O teclado parou de funcionar depois de duas semanas.",
+    "intencao": "troca_devolucao",
+    "urgencia": "media",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Gostaria de saber se tem o produto em estoque.",
+    "intencao": "duvida",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Vocês abrem no sábado?",
+    "intencao": "duvida",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Meu pedido 3 chegou com a caixa amassada.",
+    "intencao": "reclamacao",
+    "urgencia": "media",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Quero elogiar a entrega rápida.",
+    "intencao": "entrega",
+    "urgencia": "baixa",
+    "sentimento": "positivo"
+  },
+  {
+    "mensagem": "Como faço para rastrear meu pedido?",
+    "intencao": "entrega",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "Não consigo finalizar o pagamento no site.",
+    "intencao": "pagamento",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Quero cancelar o pedido 11 e receber o reembolso.",
+    "intencao": "cancelamento",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "A garantia cobre queda?",
+    "intencao": "duvida",
+    "urgencia": "baixa",
+    "sentimento": "neutro"
+  },
+  {
+    "mensagem": "O pedido 19 está atrasado, quero uma posição.",
+    "intencao": "status_pedido",
+    "urgencia": "alta",
+    "sentimento": "negativo"
+  },
+  {
+    "mensagem": "Bom dia, tudo bem?",
+    "intencao": "outro",
+    "urgencia": "baixa",
+    "sentimento": "positivo"
+  },
+  {
+    "mensagem": "Preciso dos meus dados excluídos, conforme a LGPD.",
+    "intencao": "outro",
+    "urgencia": "media",
+    "sentimento": "neutro"
+  }
+]

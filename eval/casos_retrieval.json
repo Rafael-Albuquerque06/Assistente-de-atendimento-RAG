@@ -1,0 +1,102 @@
+[
+  {
+    "pergunta": "Posso desistir da compra depois de receber?",
+    "fonte": "trocas_e_devolucoes",
+    "secao": "Prazo para desistência"
+  },
+  {
+    "pergunta": "Meu produto veio com defeito, qual o prazo para trocar?",
+    "fonte": "trocas_e_devolucoes",
+    "secao": "Troca por defeito"
+  },
+  {
+    "pergunta": "Quem paga o frete para devolver o produto?",
+    "fonte": "trocas_e_devolucoes",
+    "secao": "Frete da devolução"
+  },
+  {
+    "pergunta": "Quando o dinheiro volta para a minha conta?",
+    "fonte": "trocas_e_devolucoes",
+    "secao": "Reembolso"
+  },
+  {
+    "pergunta": "Qual o prazo de entrega para o Nordeste?",
+    "fonte": "entregas_e_prazos",
+    "secao": "Prazos por região"
+  },
+  {
+    "pergunta": "A partir de quanto o frete é grátis?",
+    "fonte": "entregas_e_prazos",
+    "secao": "Frete"
+  },
+  {
+    "pergunta": "Onde eu encontro o código de rastreio?",
+    "fonte": "entregas_e_prazos",
+    "secao": "Rastreamento"
+  },
+  {
+    "pergunta": "Meu pedido passou do prazo, o que acontece?",
+    "fonte": "entregas_e_prazos",
+    "secao": "Atrasos"
+  },
+  {
+    "pergunta": "Quantas vezes a transportadora tenta entregar?",
+    "fonte": "entregas_e_prazos",
+    "secao": "Tentativas de entrega"
+  },
+  {
+    "pergunta": "Posso parcelar em quantas vezes sem juros?",
+    "fonte": "pagamentos",
+    "secao": "Parcelamento"
+  },
+  {
+    "pergunta": "Tem desconto para pagar com Pix?",
+    "fonte": "pagamentos",
+    "secao": "Desconto no Pix"
+  },
+  {
+    "pergunta": "Quanto tempo demora o estorno no cartão de crédito?",
+    "fonte": "pagamentos",
+    "secao": "Estorno"
+  },
+  {
+    "pergunta": "Qual é o prazo de garantia dos produtos?",
+    "fonte": "garantia",
+    "secao": "Prazo de garantia"
+  },
+  {
+    "pergunta": "A garantia cobre queda ou contato com líquido?",
+    "fonte": "garantia",
+    "secao": "O que a garantia não cobre"
+  },
+  {
+    "pergunta": "Como faço para acionar a garantia?",
+    "fonte": "garantia",
+    "secao": "Como acionar"
+  },
+  {
+    "pergunta": "Quais dados vocês coletam de mim?",
+    "fonte": "privacidade",
+    "secao": "Dados coletados"
+  },
+  {
+    "pergunta": "Como peço a exclusão dos meus dados pela LGPD?",
+    "fonte": "privacidade",
+    "secao": "Direitos do titular"
+  },
+  {
+    "pergunta": "Qual é o horário do atendimento humano?",
+    "fonte": "atendimento_humano",
+    "secao": "Horário de atendimento"
+  },
+  {
+    "pergunta": "Em quais casos eu falo com um atendente?",
+    "fonte": "atendimento_humano",
+    "secao": "Quando encaminhar para um humano"
+  },
+  {
+    "pergunta": "Qual é o formato do protocolo do chamado?",
+    "fonte": "atendimento_humano",
+    "secao": "Como funciona o chamado"
+  }
+]

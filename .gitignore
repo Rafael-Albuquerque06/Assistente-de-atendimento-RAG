@@ -1,0 +1,35 @@
+# --- segredos e ambiente ---
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# --- material pessoal (não faz parte do projeto) ---
+curriculo_referencia.jpeg
+docs/referencias/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- bancos e índice vetorial (gerados) ---
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# --- logs e temporários ---
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp

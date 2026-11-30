@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+chroma_db/
+data/*.db
+*.db
+.git/
+.github/
+tests/
+eval/
+docs/
+Guia_LangChain_do_Zero_ao_RAG.pdf
+curriculo_referencia.jpeg
